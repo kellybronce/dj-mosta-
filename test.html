@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <met<!DOCTYPE html>
+a charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DJ MONSTAR | Official Portfolio</title>
+  <style>
+    /* ===== GLOBAL STYLES ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #0a0a0a;
+      color: #f1f1f1;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 {
+      color: #ffcc00;
+      letter-spacing: 1px;
+    }
+
+    a {
+      color: #ffcc00;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #fff;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      background: rgba(0, 0, 0, 0.95);
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      font-weight: 500;
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      min-height: 90vh;
+      background: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1400&q=80') no-repeat center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      max-width: 700px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 10px #000;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      color: #f1f1f1;
+    }
+
+    .btn {
+      background: #ffcc00;
+      color: #000;
+      padding: 12px 30px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    /* ===== ABOUT ===== */
+    .about p {
+      max-width: 800px;
+      margin: 20px auto;
+      color: #ddd;
+      font-size: 1.1rem;
+    }
+
+    /* ===== PORTFOLIO ===== */
+    .portfolio {
+      background: #111;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .portfolio-card {
+      background: #1a1a1a;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .portfolio-card:hover {
+      transform: scale(1.05);
+    }
+
+    .portfolio-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .portfolio-card .content {
+      padding: 20px;
+    }
+
+    /* ===== SKILLS ===== */
+    .skills-list {
+      max-width: 800px;
+      margin: 40px auto;
+      display: grid;
+      gap: 20px;
+    }
+
+    .skill-item {
+      background: #1a1a1a;
+      padding: 15px 20px;
+      border-left: 5px solid #ffcc00;
+      border-radius: 6px;
+    }
+
+    /* ===== RATE CARD ===== */
+    .rate-card {
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 10px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      color: #ddd;
+    }
+
+    th, td {
+      border-bottom: 1px solid #333;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      color: #ffcc00;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-info {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .contact-info p {
+      margin: 10px 0;
+    }
+
+    footer {
+      background: #000;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      border-top: 1px solid #222;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .hero h2 {
+        font-size: 2.2rem;
+      }
+      nav ul {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>DJ MONSTAR</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Events</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#ratecard">Rate Card</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Introducing DJ MONSTAR</h2>
+      <p>Over 20 years of spinning timeless old school vibes — from the 70s to the 2010s — across Kenya’s top cities and venues.</p>
+      <a href="#portfolio" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>Who Am I</h2>
+    <p>
+      I have over 20 years of experience in DJing, performing in diverse venues across Kenya’s leading towns and cities. Though I’m versatile across genres, my true passion lies in **Old School Music** — from 70s soul and 80s hip hop to 90s R&B and early 2000s hits.
+    </p>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="portfolio">
+    <h2>Event Portfolio</h2>
+    <div class="portfolio-grid">
+      <div class="portfolio-card">
+        <img src="https://images.unsplash.com/photo-1518972559570-7cc1309f3229?auto=format&fit=crop&w=600&q=80" alt="Old School Event">
+        <div class="content">
+          <h3>Old School Hip Hop Nights</h3>
+          <p>Monthly events held in Mombasa and Mtwapa celebrating 90s and 2000s hip hop culture.</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <img src="https://images.unsplash.com/photo-1507878866276-a947ef722fee?auto=format&fit=crop&w=600&q=80" alt="Corporate Event">
+        <div class="content">
+          <h3>Corporate Collaborations</h3>
+          <p>Worked with Safaricom, Airtel, and EABL to curate old school themed events and club nights.</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <img src="https://images.unsplash.com/photo-1573497161729-baf2ef60a3ab?auto=format&fit=crop&w=600&q=80" alt="DJ Event">
+        <div class="content">
+          <h3>Old School Theme Nights</h3>
+          <p>Partnered with clubs to establish weekly and monthly themed nights, providing creative direction and playlists.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skills-list">
+      <div class="skill-item"><strong>Playlist Curation:</strong> Years of crafting and perfecting old school hits across multiple decades.</div>
+      <div class="skill-item"><strong>Customization:</strong> I adapt my sets to audience preferences, cultural backgrounds, and event themes.</div>
+      <div class="skill-item"><strong>Mixing Skills:</strong> Expert in beatmatching, smooth transitions, and genre blending on vinyl and digital.</div>
+      <div class="skill-item"><strong>Crowd Engagement:</strong> Skilled at reading the crowd and keeping the energy high throughout every performance.</div>
+    </div>
+  </section>
+
+  <!-- RATE CARD -->
+  <section id="ratecard" class="ratecard">
+    <h2>Rate Card</h2>
+    <div class="rate-card">
+      <table>
+        <tr><th>Item</th><th>Details</th><th>Cost (KES)</th></tr>
+        <tr><td>DJ Fee</td><td>Inclusive of all sessions (27–30 Nov)</td><td>280,000</td></tr>
+        <tr><td>Transport</td><td>Return travel to coastal Kenya</td><td>10,000</td></tr>
+        <tr><td>Accommodation</td><td>Per night (27–30 Nov)</td><td>10,000</td></tr>
+        <tr><td>Meals</td><td>Breakfast (lunch & dinner provided)</td><td>5,000</td></tr>
+      </table>
+      <p style="margin-top:20px; color:#aaa;">Based on market rates and standard client charges.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Let's Work Together</h2>
+    <div class="contact-info">
+      <p><strong>Phone:</strong> +254 722 593006</p>
+      <p><strong>Email:</strong> <a href="mailto:kenozo2018@gmail.com">kenozo2018@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 DJ MONSTAR | Crafted with ❤️ for Old School Music Lovers
+  </footer>
+
+  <script>
+    // Smooth scroll effect
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
